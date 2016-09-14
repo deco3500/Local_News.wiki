@@ -17,6 +17,5 @@
 
 * icons(buttons) are quite a lot in the main page, I can see various of social communication application icons and other kind of applications. I would recommend to minimise those labels and make some categories instead;
 
-* Grant 
-* Invest time into exploring interactions. On FB comment that is sad leaves room for ambigiuiity. 
+* Grant : Invest time into exploring interactions. On FB comment that is sad leaves room for ambigiuiity. 
 * Asynchromatic interaction – you can be able to explore with a lot of interactions because you are there in a social environment. 
