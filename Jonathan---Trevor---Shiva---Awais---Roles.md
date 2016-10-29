@@ -1,6 +1,6 @@
 List who did what in the project.  i have transferred the information from the previous document.  add to it for 
 
-Jonathan Hodge - Back end team leader / Developer - Experience: Java, C, C#, PHP, Database management and System builder
+Jonathan Hodge - Back end team leader / Developer - Experience: Java, C, C#, PHP, Database management and Micro-controller system builder
  
 Shiva Balachandran - User experience / Front End UI - Experience: Project management, research, web design and graphic design, ideations
 
