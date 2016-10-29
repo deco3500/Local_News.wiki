@@ -7,9 +7,9 @@ Jonathan
 
 There were three elements to processing this prototype:
 
-Touch interaction
-Unity back-end (C# that handles the result of the interaction)
-PHP on the server that handles requests
+1Touch interaction
+2Unity back-end (C# that handles the result of the interaction)
+3PHP on the server that handles requests
 
 How it started off was attacking the touch interaction problem, as we required multiple interactions at the same time without them breaking each-other. 
 
