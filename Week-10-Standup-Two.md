@@ -16,4 +16,6 @@ Figured out Twitter's API and setup a PHP file to interact with them. Setting up
 
 Found a code base called TouchScript (https://github.com/TouchScript/TouchScript/wiki) to use for multi touch interaction, and set through attaching it to screen. Also learned it doesn't work on Mac. 
 
+Built a prototype interface.
+
 Currently using NewsAPI.org, we want something better as this doesn't provide keywords related to the articles.
