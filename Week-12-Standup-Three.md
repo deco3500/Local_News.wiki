@@ -14,4 +14,6 @@ Redesigned User Interface Elements including Twitter & News placeholder cards, B
 
 Jonathan:
 
-Found a c
+The new new's API we found is not feasible to use within our time constraints, switching back to NewsAPI.org, attaching all keywords to location. 
+
+Multi-touch is fully working, finalising each screen. Earthview needs to be finished (countries need placing and attaching to newmainInterface's mastercontroller), newmainInterface is done and a screensaver that Awais is making needs to have it's own scene. 
