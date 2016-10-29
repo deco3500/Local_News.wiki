@@ -1,4 +1,4 @@
-Research
+# Secondary Research
 
 
 Design Café – company that produces interactive tables
@@ -47,3 +47,11 @@ Richter, S., Holz, C., & Baudisch, P. (2012). Bootstrapper: Recognizing Tabletop
 
 
 Wacom. (2016). Cintiq 27QHD touch | Wacom. Retrieved September 4, 2016, from http://www.wacom.com/en-us/products/pen-displays/cintiq-27-qhd-touch
+
+
+# Primary Research
+
+Ethnographic Study of Coffee Cafés
+User Testing Focus Groups
+Observations
+Cognitive Walkthroughs
