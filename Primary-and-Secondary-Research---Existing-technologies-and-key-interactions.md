@@ -27,3 +27,23 @@ Academic references
 Existing multi-touch applications
 •	http://www.intuilab.com
 
+
+Caballero, D., Wen, Y., Prieto, L. P., & Dillenbourg, P. (2014). Single locus of control in a tangible paper-based tabletop application: an exploratory study. In Proceedings of the Ninth ACM International Conference on Interactive Tabletops and Surfaces (pp. 351–356). ACM. Retrieved from http://dl.acm.org/citation.cfm?id=2669545
+
+
+Fiebrink, R., Morris, D., & Morris, M. R. (2009). Dynamic mapping of physical controls for tabletop groupware. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (pp. 471–480). ACM. Retrieved from http://dl.acm.org/citation.cfm?id=1518778
+
+
+Gaver, W. W., Bowers, J., Boucher, A., Gellerson, H., Pennington, S., Schmidt, A., … Walker, B. (2004). The Drift Table: Designing for Ludic Engagement. In CHI ’04 Extended Abstracts on Human Factors in Computing Systems (pp. 885–900). New York, NY, USA: ACM. http://doi.org/10.1145/985921.985947
+
+
+Gohring, E. M. and N. (2008, April 2). Microsoft coffee-table PCs “surface” at AT&T stores. Retrieved September 4, 2016, from http://www.computerworld.com/article/2536331/computer-hardware/microsoft-coffee-table-pcs--surface--at-at-t-stores.html
+
+
+Harper, D., Brand, M., & Nelson, T. (n.d.). Globemasters. Retrieved September 4, 2016, from https://vimeo.com/23983508
+
+
+Richter, S., Holz, C., & Baudisch, P. (2012). Bootstrapper: Recognizing Tabletop Users by Their Shoes. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (pp. 1249–1252). New York, NY, USA: ACM. http://doi.org/10.1145/2207676.2208577
+
+
+Wacom. (2016). Cintiq 27QHD touch | Wacom. Retrieved September 4, 2016, from http://www.wacom.com/en-us/products/pen-displays/cintiq-27-qhd-touch
