@@ -1,0 +1,1 @@
+Each of us have to write a short (and I mean short) description of what we said at Stand Up One
