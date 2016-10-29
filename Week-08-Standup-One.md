@@ -10,4 +10,4 @@ Reviewed multiple interactive table designs including the Drift Table, Microsoft
 
 Jonathan:
 
-Learning Unity. Deciding wetheher to use 2D or 3D. Came to the conclusion that both were the same and for simplicity's sake we would use Unity 2D. Gathering old PHP files to reconstruct for this prototype.
+Learning Unity. Deciding whether to use 2D or 3D. Came to the conclusion that both were the same and for simplicity's sake we would use Unity 2D. Gathering old PHP files to reconstruct for this prototype.
