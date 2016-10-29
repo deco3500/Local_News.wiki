@@ -1,0 +1,1 @@
+We each have to give a brief outline of what we said in this Standup.
