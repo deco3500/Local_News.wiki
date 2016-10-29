@@ -1,10 +1,15 @@
 We each have to give a brief outline of what we said in this Standup.
 
-Awais:
-_User Interface:_
+Awais:  
+
+_User Interface:_  
+
 Iterated over table design concept, adjusted user interface to rectangular space - changing from a 4 person square table to a 6 person table. Adjusted and developed mockups through paper prototyping for how to cater to different screen sections for Social and Mainstream media newsfeeds and play areas. 
-_Call to Action_
-Developed Logo and Call to Action with Trevor's reference, to drive table context to user through physical signage.
-_Build_
+_Call to Action_  
+
+Developed Logo and Call to Action with Trevor's reference, to drive table context to user through physical signage.  
+
+_Build_  
+
 Started development of table structure, built mockup of table on illustrator according to panel sizes and dimensions both for cutting and etching, helped contribute to physical build of table structure
 
