@@ -10,3 +10,8 @@ Built on physical aspects of the table, added wood stain to panels to add coffee
 
 _User Interface:_  
 Redesigned User Interface Elements including Twitter & News placeholder cards, Background for play area screen, Video for Call-to-Action for Opening/Resting screen and its click-through to scene change function. Developed promotional flyer for table with Shiva.
+
+
+Jonathan:
+
+Found a c
