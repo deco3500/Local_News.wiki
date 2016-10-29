@@ -51,7 +51,12 @@ Wacom. (2016). Cintiq 27QHD touch | Wacom. Retrieved September 4, 2016, from htt
 
 # Primary Research
 
-Ethnographic Study of Coffee Cafés
-User Testing Focus Groups
-Observations
-Cognitive Walkthroughs
+* Ethnographic Study of Coffee Cafés
+* Paper Prototyping
+* Bodystorming
+* Critique Reflection
+* Storyboarding & Sketching
+* Scenario Building
+* User Testing Focus Groups
+* Observations
+* Cognitive Walkthroughs
