@@ -10,3 +10,6 @@ Developed Logo and Call to Action with Trevor's reference, to drive table contex
 _Build_  
 Started development of table structure, built mockup of table on illustrator according to panel sizes and dimensions both for cutting and etching, helped contribute to physical build of table structure
 
+Jonathan:
+
+Figured out Twitter's API and setup a PHP file to interact with them. Setting up a zone for the file to go onto. Struggling with making multi-touch script within unity and it is dominating my time. 
