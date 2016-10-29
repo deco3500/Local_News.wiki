@@ -12,4 +12,4 @@ Started development of table structure, built mockup of table on illustrator acc
 
 Jonathan:
 
-Figured out Twitter's API and setup a PHP file to interact with them. Setting up a zone for the file to go onto. Struggling with making multi-touch script within unity and it is dominating my time. 
+Figured out Twitter's API and setup a PHP file to interact with them. Setting up a zone for the file to go onto. Found a code base called TouchScript (https://github.com/TouchScript/TouchScript/wiki) to use for multi touch interaction, and set through attaching it to screen. Also learned it doesn't work on Mac. 
