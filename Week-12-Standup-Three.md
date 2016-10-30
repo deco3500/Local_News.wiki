@@ -17,3 +17,22 @@ Jonathan:
 The new new's API we found is not feasible to use within our time constraints, switching back to NewsAPI.org, attaching all keywords to location. 
 
 Multi-touch is fully working, finalising each screen. Earthview needs to be finished (countries need placing and attaching to newmainInterface's mastercontroller), newmainInterface is done and a screensaver that Awais is making needs to have it's own scene. 
+
+
+Shiva:
+
+_User Testing:_
+Conducted user testing sessions with two focus groups with the objective to understand aspects such as communication of the context, refining existing interactions, and the feedback to the user. 
+
+
+_Build:_
+Built the table to cut, affix members of the table along with Awais
+
+_:Crystallize MVP and define actions:_
+Crystallized the MVP in terms of user interface components, functional capabilities and aesthetics to re-prioritise and assign actions to each of the team members for back-end and front-end.
+
+_:Marketing Assets:_
+Created the flyers for Daily planet for class and ABC's presentation.
+
+_:Crystallize context and user interface:_
+The context was relooked at and we conceptualized the prompt and the content we wanted to deliver to the target audience. Reiterated User interface and refined interactions to deliver better meaning to the content. 
