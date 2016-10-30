@@ -11,13 +11,6 @@ Based upon the concept we assessed the form factor of the table. Initially, the 
 
 Building on that, we decided to have a touch and drag interaction to explore the earth interface to expand the explorative nature of earth and also in terms of the news interface, we came up with interactions such as rotate, scale and moving of cards. Imbibing these interactions made us consider 3 user interfaces for which we bodystormed and tested each instance. 
 
-
-***
-
-**_The following are the three instances of UI that we had explored and bodystormed (put images here)_**
-
-***
-
 From the three user interfaces we looked at, the first entailed a split view of twitter feeds versus news articles on the other side this was as per the initial concept. Post our testing session, feedback, and bodystorm, The issue with this UI was that this hampered users on polar opposites of the interface to access either news or twitter but not both together. 
 
 The second interface showcased six pockets across the table. This UI was cultivated to allow users easy access to both tweets and news articles at their seat. Through feedback, the issue with this interface was that it hampered the social nature of the table and assisted individual attributes more. Also, this did not promote conversations. Also, this interface gave out a very cluttered look, therefore, was scrapped.
