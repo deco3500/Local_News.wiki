@@ -1,4 +1,15 @@
-**Actionable feedback – Local Knowledge**
+**Actionable feedback**
+
+On 31 August we conducted an evaluation session of our concept using a paper prototype of our concept.
+
+![Paper Prototype 2](http://farm6.staticflickr.com/5463/30570647551_2b00e68769_b.jpg)
+
+
+![Local News Paper Prototype 1](http://farm6.staticflickr.com/5333/30541788762_31eed4a608_b.jpg)
+
+
+
+We obtained a wide range of feedback:
 
 * A nice challenge will be how do you make the news easily digestible, so people aren't reading in silence. The news articles need to be brief and starters for conversation.  I like the idea of news augmenting the conversation.
 * I think it would be good recording yourselves having some conversations about news at a specific locations, and then see how the conversation could have been augmented. – checking ambient noise and ability to converse.
