@@ -1,1 +1,1 @@
-Write the pitch for the table
+Local Knowledge is an interactive table that allows people of all ages and walks of life to
