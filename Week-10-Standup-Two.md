@@ -25,10 +25,17 @@ Currently using NewsAPI.org, we want something better as this doesn't provide ke
 Shiva:
 
 _Primary Research:_
-Continued ethnographic studies at different coffee shops to ascertain behavioral patterns of multiple people at a table to gather more specific interactions between people such as passing the newspaper, playing with objects on the tables, writing and reading together.
+Continued ethnographic studies at different coffee shops to ascertain behavioural patterns of multiple people at a table to gather more specific interactions between people such as passing the newspaper, playing with objects on the tables, writing and reading together.
 
-_Conceptualization (iteration):_
-Reiterated the UI of the table along with Awais to understand the implication on behavioral patterns, physical and digital interactions associated with the user interface.
+Conceptualisation (iteration):_
+Reiterated the UI of the table along with Awais to understand the implication on behavioural patterns, physical and digital interactions associated with the user interface.
 
 _Build:_
 Worked on building the physical structure of the table. 
+
+Trevor:
+Research has seen a different turn to the concept.  Where the table was about just search and comparing the news that related to them, it can be utilised to bring technology to the sharing of news. The traditional way people would share news at a coffee shop would be individuals sitting and reading individual parts of the newspaper.  The table is endeavouring to bring people to read, share and discuss the news appearing in front of them on the table.
+
+The search for an Earth has lead to using a globe from the Unity assets store which allows some interactivity.
+
+The build of the table framework has begun and the form has changed from square to rectangle due to the shape of the interactive screen.  The table is slightly bigger then the screen providing a ledge to place personal belongings and coffee mugs.   
