@@ -38,4 +38,4 @@ Research has seen a different turn to the concept.  Where the table was about ju
 
 The search for an Earth has lead to using a globe from the Unity assets store which allows some interactivity.
 
-The build of the table framework has begun and the form has changed from square to rectangle due to the shape of the interactive screen.  The table is slightly bigger then the screen providing a ledge to place personal belongings and coffee mugs.   
+The build of the table framework has begun and the form has changed from square to rectangle due to the shape of the interactive screen.  The table is slightly bigger then the screen providing a ledge to place personal belongings and coffee mugs.   The logo of Daily Planet has been laser printed into panels the edge around the table.  The panels for the edge of the table will be laser cut this week. 
