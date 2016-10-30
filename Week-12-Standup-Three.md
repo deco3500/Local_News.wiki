@@ -28,11 +28,16 @@ Conducted user testing sessions with two focus groups with the objective to unde
 _Build:_
 Built the table to cut, affix members of the table along with Awais
 
-_Crystallize MVP and define actions:_
-Crystallized the MVP in terms of user interface components, functional capabilities and aesthetics to re-prioritise and assign actions to each of the team members for back-end and front-end.
+Crystallise MVP and define actions:_
+Crystallised the MVP in terms of user interface components, functional capabilities and aesthetics to re-prioritise and assign actions to each of the team members for back-end and front-end.
 
 _Marketing Assets:_
 Created the flyers for Daily planet for class and ABC's presentation.
 
-_Crystallize context and user interface:_
-The context was relooked at and we conceptualized the prompt and the content we wanted to deliver to the target audience. Reiterated User interface and refined interactions to deliver better meaning to the content. 
+Crystallise context and user interface:_
+The context was revisited at and we conceptualised the prompt and the content we wanted to deliver to the target audience. Reiterated User interface and refined interactions to deliver better meaning to the content. 
+
+Trevor:
+Exploring the both problem spaces we wanted to have people testing the table not only just interact with the table but also with each other.  The interactivity was apparent on the table but not always for the right reasons.  Some found the table as a game space as opposed a place of finding and sharing news.  Some of the build features of the table piece lead to this - cards that collide and expand to take up the whole space.
+
+The table has been constructed and ready for the screen to fit in. 
