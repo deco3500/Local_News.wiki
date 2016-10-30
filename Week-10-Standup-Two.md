@@ -19,3 +19,16 @@ Found a code base called TouchScript (https://github.com/TouchScript/TouchScript
 Built a prototype interface.
 
 Currently using NewsAPI.org, we want something better as this doesn't provide keywords related to the articles.
+
+
+
+Shiva:
+
+_:Primary Research:_
+Continued ethnographic studies at different coffee shops to ascertain behavioral patterns of multiple people at a table to gather more specific interactions between people such as passing the newspaper, playing with objects on the tables, writing and reading together.
+
+_:Conceptualization (iteration):_
+Reiterated the UI of the table along with Awais to understand the implication on behavioral patterns, physical and digital interactions associated with the user interface.
+
+_:Build:_
+Worked on building the physical structure of the table. 
