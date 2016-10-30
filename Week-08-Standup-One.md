@@ -22,3 +22,11 @@ Conducted an ethnographic study at coffee shops to observe and understand people
 _Secondary research:_  
 Performed a tech survey of existing models of interactive tables to note gestures, assess technical feasibility and existing interactions. Also reviewed existing academic research about user behavior with existing interactive tables.
 
+Trevor:
+_Frontend research:_
+The initial thoughts for the interactive components of the table was to utilise Google Earth.  This would provide the interactivity that allowed the user of the table to pinpoint a position on the globe which would take them to a certain country/city and draw news from that location.  Google Earth allowed you to zoom in and out and search closely for a location.  Google earth has been deprecated and therefore doesn't allow you to access the API and perform what I intended to do.
+
+I have been searching for other avenues to provide this type of interaction.  Google maps is a possibility but doesn't have the same interactive capabilities. 
+
+I have been learning Unity to be the basis for setting up the front end of the project. 
+
