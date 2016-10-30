@@ -11,7 +11,8 @@ On 31 August we conducted an evaluation session of our concept using a paper pro
 
 We obtained a wide range of feedback:
 
-* A nice challenge will be how do you make the news easily digestible, so people aren't reading in silence. The news articles need to be brief and starters for conversation.  I like the idea of news augmenting the conversation.
+> A nice challenge will be how do you make the news easily digestible, so people aren't reading in silence. The news articles need to be brief and starters for conversation.  I like the idea of news augmenting the conversation.
+
 * I think it would be good recording yourselves having some conversations about news at a specific locations, and then see how the conversation could have been augmented. – checking ambient noise and ability to converse.
 * Another good feed is the CIA world factbook
 
