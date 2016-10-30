@@ -18,13 +18,17 @@ Building on that, we decided to have a touch and drag interaction to explore the
 
 ***
 
-From the three user interfaces we looked at, the first entailed a split view of twitter feeds versus news articles on the other side this was as per the initial concept. The issue with this UI was that this hampered users on polar opposites of the interface to access either news or twitter but not both together. 
+From the three user interfaces we looked at, the first entailed a split view of twitter feeds versus news articles on the other side this was as per the initial concept. Post our testing session, feedback, and bodystorm, The issue with this UI was that this hampered users on polar opposites of the interface to access either news or twitter but not both together. 
 
-The second interface showcased six pockets across the table. This UI was cultivated to allow users easy access to both tweets and news articles at their seat. 
-The three user interfaces we decided to have a split screen where we would have news articles from one side and tweets on the other. 
+The second interface showcased six pockets across the table. This UI was cultivated to allow users easy access to both tweets and news articles at their seat. Through feedback, the issue with this interface was that it hampered the social nature of the table and assisted individual attributes more. Also, this did not promote conversations. Also, this interface gave out a very cluttered look, therefore, was scrapped.
 
+Based upon more contextual inquiries, and unstructured inquiries, the third interface we cultivated was more intuitive and free off twitter feeds. The purpose of this interface was to allow each user to interact with news feeds and equally participate in discussions. Also, the twitter feeds would pour into the interface as the news card is interacted with. 
 
+The components of the UI also have evolved with iterations with changes in the background images, card layouts, fluid flow of the elements in the UI, and interactions. 
 
+Finally, to set the context straight to new users, we set up a 30-second video prompt so that users can understand a clear context and associated interactions with it.
+
+***
 
 **Jonathan** 
 
