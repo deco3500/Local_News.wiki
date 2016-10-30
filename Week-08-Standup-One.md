@@ -13,3 +13,12 @@ Jonathan:
 Learning Unity. Deciding whether to use 2D or 3D. Came to the conclusion that both were the same and for simplicity's sake we would use Unity 2D. Gathering old PHP files to reconstruct for this prototype.
 
 Coding multi-touch screen interaction, it is proving too hard to handle.
+
+
+Shiva:
+_Primary research:_  
+Conducted an ethnographic study at coffee shops to observe and understand people's interactions and gestures on a coffee table.
+
+_Secondary research:_  
+Performed a tech survey of existing models of interactive tables to note gestures, assess technical feasibility and existing interactions. Also reviewed existing academic research about user behavior with existing interactive tables.
+
